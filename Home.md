@@ -1,0 +1,10 @@
+# LCDM Research Group Wiki
+
+Home of project pages and general information. 
+
+### Ongoing Efforts
+
+* n-gram Reconstruction of Text Documents
+* News Article Geocoding
+
+### Future Endeavors
