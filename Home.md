@@ -4,7 +4,7 @@ Home of project pages and general information.
 
 ### Ongoing Efforts
 
-* n-gram Reconstruction of Text Documents
+* [n-gram Reconstruction of Text Documents](https://github.com/ProfessorBrunner/DSResearch/wiki/n-gram-Reconstruction-of-Text-Documents)
 * News Article Geocoding
 
 ### Future Endeavors
